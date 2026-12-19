@@ -23,13 +23,13 @@ const App = () => {
       />
 
       <Routes>
-        <Route path='/' element={<News setProgress={setProgress} apiKey={apiKey} pagesize={10} category="general" />}></Route>
-        <Route path='/business' element={<News setProgress={setProgress} apiKey={apiKey} pagesize={10} category="business" />}></Route>
-        <Route path='/entertainment' element={<News setProgress={setProgress} apiKey={apiKey} pagesize={10} category="entertainment" />}></Route>
-        <Route path='/sport' element={<News setProgress={setProgress} apiKey={apiKey} pagesize={10} category="sports" />}></Route>
-        <Route path='/health' element={<News setProgress={setProgress} apiKey={apiKey} pagesize={10} category="health" />}></Route>
-        <Route path='/science' element={<News setProgress={setProgress} apiKey={apiKey} pagesize={10} category="science" />}></Route>
-        <Route path='/technology' element={<News setProgress={setProgress} apiKey={apiKey} pagesize={10} category="technology" />}></Route>
+        <Route path='/' element={<News key="general"setProgress={setProgress} apiKey={apiKey} pagesize={10} category="general" />}></Route>
+        <Route path='/business' element={<News key="business"setProgress={setProgress} apiKey={apiKey} pagesize={10} category="business" />}></Route>
+        <Route path='/entertainment' element={<News key="entertainment"setProgress={setProgress} apiKey={apiKey} pagesize={10} category="entertainment" />}></Route>
+        <Route path='/sport' element={<News key="sports"setProgress={setProgress} apiKey={apiKey} pagesize={10} category="sports" />}></Route>
+        <Route path='/health' element={<News key="health"setProgress={setProgress} apiKey={apiKey} pagesize={10} category="health" />}></Route>
+        <Route path='/science' element={<News key="science"setProgress={setProgress} apiKey={apiKey} pagesize={10} category="science" />}></Route>
+        <Route path='/technology' element={<News key="technology"setProgress={setProgress} apiKey={apiKey} pagesize={10} category="technology" />}></Route>
       </Routes>
     </div>
   )
